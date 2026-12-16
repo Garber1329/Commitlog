@@ -2,4 +2,4 @@
     <h2>Contact section by Vitalii</h2>
 </section>`,"./partials/header.html":`<header>
     <h1>Hello World</h1>
-</header>`});document.querySelectorAll(`[data-partial]`).forEach(t=>{let n=t.dataset.partial,r=e[`./partials/${n}.html`];if(typeof r!=`string`)throw Error(`Missing HTML partial: ${n}`);t.innerHTML=r});
+</header>`,"./partials/open-source.html":`<h2>open-source by matvi</h2>`});document.querySelectorAll(`[data-partial]`).forEach(t=>{let n=t.dataset.partial,r=e[`./partials/${n}.html`];if(typeof r!=`string`)throw Error(`Missing HTML partial: ${n}`);t.innerHTML=r});
