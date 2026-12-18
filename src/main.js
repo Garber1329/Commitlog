@@ -3,6 +3,7 @@ import heroImg from './assets/hero.png'
 import javascriptLogo from './assets/javascript.svg'
 import viteLogo from './assets/vite.svg'
 import { setupCounter } from './counter.js'
+import '../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'
 
 const partials = import.meta.glob('./partials/*.html', {
   query: '?raw',
