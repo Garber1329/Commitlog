@@ -1,1 +1,63 @@
-/* Styles for the experience partial. */
+.container-experience-1{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.experience-number{
+    color: #00d49f;
+}
+.experience-divider{
+    color: #ccc;
+}
+.experience-title{
+    font-weight: bold;
+    color: #ccc;
+}
+.experience-heading{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ccc;
+}
+.experience-commit{
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #00d49f;
+    border: 1px solid #33e0b58a;
+}
+.experience-dates{
+    color: #ccc;
+}
+.experience-role{
+    color: #9c9c9c;
+}
+.experience-item-container{
+    display: flex;
+justify-content: center;
+gap: 100px;
+
+
+    margin-top: 75px;
+}
+section{
+    padding: 100px 0;
+    background-color: #0d1014;
+}       
+.content{
+    color: #ccc;
+    
+}    
+.content-item-title{
+    color: #ffffff;
+}
+.Experience-item-content{
+    background-color: #14171b;  
+    width: 1000px;
+    height: 600px;
+}
+.experience-subheading{
+    color: #8c8d8d;
+}
+li{
+    list-style: none;
+}
