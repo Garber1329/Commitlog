@@ -314,7 +314,7 @@
     <link rel="stylesheet" href="../styles/experience.css">
 </head>
 <body>
-    <section>
+    <section class="section112">
     <div class="container-experience-1">
     <h4 class="experience-number">02</h4>
     <h4 class="experience-divider">//</h4>
