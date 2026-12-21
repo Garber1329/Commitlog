@@ -304,9 +304,47 @@
     </div>
 </section>`,n=`<section class="contact">
     <h2>Contact section by Vitalii</h2>
-</section>`,r=`<section>
-    <h1>Тут був Тимофій </h1>
-</section>`,i=`<header>
+</section>`,r=`
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/experience.css">
+</head>
+<body>
+    <section>
+    <div class="container-experience-1">
+    <h4 class="experience-number">02</h4>
+    <h4 class="experience-divider">//</h4>
+    <h4 class="experience-title">experience</h4>
+    </div>
+    <div class="">
+    <h1 class="experience-heading">Eleven years of systems people rely on </h1>
+    <h2 class="experience-subheading">Newest first, like any good log. Each role lists the outcomes I'd point a hiring manager to.</h2>
+    </div>
+    <div class="experience-item-container">
+    <div class="">
+        <h3>a41f9c2</h3>
+        <h3 class="experience-commit">HEAD → current</h3>
+        <h3 class="experience-dates">2021 — now</h3>
+    </div>
+    <div class="Experience-item-content">
+    <h2 class="content-item-title">Tidewater Payments</h2>
+    <h3 class="experience-role">Card payments for 9,000 merchants · Remote, Amsterdam HQ · 400 people</h3>
+    <h3 class="experience-role">Staff Software Engineer, Ledger & Reliability</h3>
+    <ul class="experience-list">
+    <li>Led the redesign of the payment ledger around idempotent, append-only writes. Duplicate charges fell from 1 in 40k to zero over 14 months and €2.1B processed.</li>
+    <li></li>
+    <li></li>
+    <li></li>
+    </ul>
+    </div>
+    </div>
+</section>
+</body>
+</html>`,i=`<header>
     <div class="container">
         <nav class="navbar md:navbar-expand bg-1">
             <div class="container-fluid">
