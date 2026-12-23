@@ -1,1 +1,23 @@
-/* Styles for the about partial. */
+details {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+}
+
+summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Зміна кольору стандартного трикутника */
+summary::marker {
+  color: #2563eb;
+}
+
+/* Стилі для відкритого стану */
+details[open] summary {
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
