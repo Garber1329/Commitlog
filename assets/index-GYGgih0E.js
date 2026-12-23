@@ -354,6 +354,15 @@
     </div>
     </div>
 </section>
+<details name="faq" open>
+  <summary>Питання 1 (відкрите одразу)</summary>
+  <p>Відповідь на перше питання.</p>
+</details>
+
+<details name="faq">
+  <summary>Питання 2</summary>
+  <p>Відповідь на друге питання.</p>
+</details>
 </body>
 </html>`,i=`<header>
     <div class="container">
