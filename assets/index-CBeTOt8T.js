@@ -1,6 +1,4 @@
-(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=`<<<<<<< Updated upstream
-
-<!doctype html>
+(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=`<!doctype html>
 <html lang="en" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
@@ -110,7 +108,6 @@
         </div>
       </div>
 
-      <!-- INFRASTRUCTURE -->
       <div class="card skill-card border-secondary-subtle">
         <div class="card-header d-flex justify-content-between py-3">
           <strong>infrastructure<span class="muted">.yml</span></strong>
@@ -164,10 +161,8 @@
       </div>
     </div>
 
-    <!-- RIGHT COLUMN -->
     <div class="col-6 skill-column">
 
-      <!-- DATA -->
       <div class="card skill-card border-secondary-subtle mb-4">
         <div class="card-header d-flex justify-content-between py-3">
           <strong>data<span class="muted">.yml</span></strong>
@@ -220,7 +215,6 @@
         </div>
       </div>
 
-      <!-- PRACTICE -->
       <div class="card skill-card border-secondary-subtle">
         <div class="card-header d-flex justify-content-between py-3">
           <strong>practice<span class="muted">.yml</span></strong>
@@ -285,7 +279,6 @@
 </main>
 </body>
 </html>
-=======
 <!doctype html>
 <html lang="en" data-bs-theme="dark">
 
@@ -355,272 +348,6 @@
     </style>
 </head>
 
-<body>
-    <main class="container-fluid skills px-4 py-5">
-        <header class="mb-4">
-            <div class="font-monospace text-success small mb-2">03 // skills</div>
-            <h1 class="fw-bold mb-2">Skills matrix</h1>
-            <p class="text-secondary mb-4">
-                Rated honestly on a five-step scale, with the years I have used each one in production.
-            </p>
-            <div class="d-flex flex-wrap gap-3 font-monospace small muted">
-                <span><b class="text-light">5</b> expert — designs, leads and teaches it</span>
-                <span><b class="text-light">4</b> advanced — owns it in production</span>
-                <span><b class="text-light">3</b> proficient — ships with it independently</span>
-                <span><b class="text-light">2</b> working — productive with some help</span>
-            </div>
-        </header>
-        <div class="row g-4">
-            <div class="col-6 skill-column">
-                <div class="card skill-card border-secondary-subtle mb-4">
-                    <div class="card-header d-flex justify-content-between py-3">
-                        <strong>languages<span class="muted">.yml</span></strong>
-                        <small class="font-monospace muted">5 entries</small>
-                    </div>
-                    <div class="card-body py-2 px-3">
-                        <div class="skill-row muted font-monospace small">
-                            <span>skill</span><span>level</span><span class="text-end">years</span>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Go</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar active"></i>
-                                </div>
-                                <small class="muted">5 · expert</small>
-                            </div>
-                            <small class="text-end muted">8 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>SQL</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar active"></i>
-                                </div>
-                                <small class="muted">5 · expert</small>
-                            </div>
-                            <small class="text-end muted">11 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>TypeScript</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">6 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Python</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar"></i><i class="bar"></i></div>
-                                <small class="muted">3 · proficient</small>
-                            </div>
-                            <small class="text-end muted">5 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Rust</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar"></i><i class="bar"></i></div>
-                                <small class="muted">3 · proficient</small>
-                            </div>
-                            <small class="text-end muted">3 yrs</small>
-                        </div>
-                    </div>
-                </div>
-                <div class="card skill-card border-secondary-subtle">
-                    <div class="card-header d-flex justify-content-between py-3">
-                        <strong>infrastructure<span class="muted">.yml</span></strong>
-                        <small class="font-monospace muted">5 entries</small>
-                    </div>
-                    <div class="card-body py-2 px-3">
-                        <div class="skill-row muted font-monospace small">
-                            <span>skill</span><span>level</span><span class="text-end">years</span>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Kubernetes</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">6 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Terraform</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">5 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Observability</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar active"></i>
-                                </div>
-                                <small class="muted">5 · expert</small>
-                            </div>
-                            <small class="text-end muted">7 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Linux &amp; networking</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">11 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>CI/CD pipelines</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">9 yrs</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-6 skill-column">
-                <div class="card skill-card border-secondary-subtle mb-4">
-                    <div class="card-header d-flex justify-content-between py-3">
-                        <strong>data<span class="muted">.yml</span></strong>
-                        <small class="font-monospace muted">5 entries</small>
-                    </div>
-                    <div class="card-body py-2 px-3">
-                        <div class="skill-row muted font-monospace small">
-                            <span>skill</span><span>level</span><span class="text-end">years</span>
-                        </div>
-                        <div class="skill-row">
-                            <strong>PostgreSQL</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar active"></i>
-                                </div>
-                                <small class="muted">5 · expert</small>
-                            </div>
-                            <small class="text-end muted">11 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Kafka</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">5 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Redis</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">7 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Event sourcing</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">5 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>ClickHouse</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar"></i><i class="bar"></i><i class="bar"></i></div>
-                                <small class="muted">2 · working</small>
-                            </div>
-                            <small class="text-end muted">1 yr</small>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card skill-card border-secondary-subtle">
-                    <div class="card-header d-flex justify-content-between py-3">
-                        <strong>practice<span class="muted">.yml</span></strong>
-                        <small class="font-monospace muted">5 entries</small>
-                    </div>
-                    <div class="card-body py-2 px-3">
-                        <div class="skill-row muted font-monospace small">
-                            <span>skill</span><span>level</span><span class="text-end">years</span>
-                        </div>
-                        <div class="skill-row">
-                            <strong>System design</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar active"></i>
-                                </div>
-                                <small class="muted">5 · expert</small>
-                            </div>
-                            <small class="text-end muted">7 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Incident command</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">6 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Mentoring</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">5 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Technical writing</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar active"></i><i class="bar"></i></div>
-                                <small class="muted">4 · advanced</small>
-                            </div>
-                            <small class="text-end muted">8 yrs</small>
-                        </div>
-                        <div class="skill-row">
-                            <strong>Hiring &amp; interviewing</strong>
-                            <div class="d-flex align-items-center gap-2">
-                                <div class="bars"><i class="bar active"></i><i class="bar active"></i><i
-                                        class="bar active"></i><i class="bar"></i><i class="bar"></i></div>
-                                <small class="muted">3 · proficient</small>
-                            </div>
-                            <small class="text-end muted">4 yrs</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-
-        <footer class="font-monospace small mt-4 muted">
-            <span class="text-info">while</span> (learning) {
-            <span class="text-success">"Zig"</span>,
-            <span class="text-success">"formal specs in TLA+"</span>,
-            <span class="text-success">"product management basics"</span> }
-        </footer>
-
-    </main>
-</body>
-
-</html>
->>>>>>> Stashed changes
 `,t=`<section>
     <div class="container">
         <div class="card" style="width: 18rem;">
